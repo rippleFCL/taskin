@@ -184,7 +184,7 @@ class TaskReport(Base):
 if environment == "dev":
     SQLALCHEMY_DATABASE_URL = "sqlite:///./taskin.db"
 else:
-    SQLALCHEMY_DATABASE_URL = "sqlite:////app/data/taskin.db"
+    SQLALCHEMY_DATABASE_URL = "sqlite:////data/taskin.db"
 
 engine = create_engine(
     SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
