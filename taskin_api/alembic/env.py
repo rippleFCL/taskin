@@ -34,7 +34,7 @@ def get_url():
     if environment == "dev":
         return "sqlite:///./taskin.db"
     else:
-        return "sqlite:////app/data/taskin.db"
+        return "sqlite:////data/taskin.db"
 
 
 def run_migrations_offline() -> None:
