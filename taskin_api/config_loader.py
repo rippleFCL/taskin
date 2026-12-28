@@ -81,7 +81,7 @@ class AppConfig(BaseModel):
     computed_times: list[ComputeTimeConfig] = Field(default_factory=list)
 
 
-_CONFIG_PATH: str = "config.yml"
+_CONFIG_PATH: str = os.getenv("CONFIG_PATH", "config.yml")
 
 
 def init_config(config_path: str = "config.yml") -> AppConfig:
